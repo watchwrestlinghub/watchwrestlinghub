@@ -1,16 +1,16 @@
-## Hi there 👋
+# Watch Wrestling Hub
 
-<!--
-**watchwrestlinghub/watchwrestlinghub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to **Watch Wrestling Hub** — your guide to wrestling schedules, upcoming events, results and how to watch.
 
-Here are some ideas to get you started:
+## What you will find
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Upcoming wrestling events and show schedules
+- Match cards and event previews
+- Results and recaps after major shows
+- Practical guides on how and where to watch
+
+## Visit the website
+
+For the latest schedules and updates, visit [watchwrestlinghub.com](https://watchwrestlinghub.com/).
+
+Stay up to date with the next big event and never miss a show.
