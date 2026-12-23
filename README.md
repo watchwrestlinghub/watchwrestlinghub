@@ -17,4 +17,4 @@ Stay up to date with the next big event and never miss a show.
 
 ## Latest update
 
-- [WWE Raw 12/21/26 – 21st December 2026](https://watchwrestlinghub.com/wwe-raw-12-21-26/) — preview, match card, start time and results. Becky Lynch vs. Roxanne Perez is advertised for Capital One Arena in Washington, D.C., streaming on Netflix.
+- [AEW Dynamite 12/23/26 – 23rd December 2026](https://watchwrestlinghub.com/aew-dynamite-12-23-26/) — preview, match card, start time and results. Konosuke Takeshita vs. Wardlow vs. Nick Wayne is advertised for the Holiday Bash edition at Wintrust Arena in Chicago, Illinois, on TBS and HBO Max.
