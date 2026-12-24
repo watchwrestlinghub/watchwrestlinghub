@@ -18,5 +18,6 @@ Stay up to date with the next big event and never miss a show.
 ## Latest update
 
 - [AEW Dynamite 12/23/26 – 23rd December 2026](https://watchwrestlinghub.com/aew-dynamite-12-23-26/) — preview, match card, start time and results. Konosuke Takeshita vs. Wardlow vs. Nick Wayne is advertised for the Holiday Bash edition at Wintrust Arena in Chicago, Illinois, on TBS and HBO Max.
+- [AEW Collision 12/19/26 – 19th December 2026](https://watchwrestlinghub.com/aew-collision-12-19-26/) — preview, match card, start time and results. Saturday 19 December 2026 was also the date of AEW Worlds End 2026 at Target Center in Minneapolis, with a Collision countdown listing at 8 p.m. ET on TNT and HBO Max.
 - [WWE SmackDown 12/18/26 – 18th December 2026](https://watchwrestlinghub.com/wwe-smackdown-12-18-26/) — preview, match card, start time and results. Damian Priest won the WWE United States Championship from Trick Williams, and Charlotte Flair and Tatum Paxley retained the Women's Tag Team Championships at PeoplesBank Arena in Hartford, Connecticut, on USA Network and Netflix.
 - [TNA iMPACT 12/17/26 – 17th December 2026](https://watchwrestlinghub.com/tna-impact-12-17-26/) — preview, match card, start time and results. Five championship matches were held, headlined by Leon Slater defending the TNA World Championship against Rich Swann.
